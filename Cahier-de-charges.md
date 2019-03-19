@@ -49,7 +49,7 @@ Gestion de projets
     Une présentation sur la méthode Agile
     Quelques outils et un glossaire pour gérer un projet avec la méthode Agile
 
-### Code
+### Cod
 
     * Ubuntu Server
     * Flask

@@ -49,9 +49,9 @@ Gestion de projets
     Une présentation sur la méthode Agile
     Quelques outils et un glossaire pour gérer un projet avec la méthode Agile
 
-### Cod
+### Code
 
-    * Ubuntu Server
-    * Flask
-    * SQL-lite
-    * Python
+* Ubuntu Server
+* Flask
+* SQL-lite
+* Python
